@@ -1,14 +1,7 @@
-<h1 align="center">Hi, I'm Dawid</h1>
-<h3 align="center">Solutions Architect | Process automation, integrations, and AI/ML in business practice</h3>
+# Hi, I'm Dawid
+### Solutions Architect | Process automation, integrations, and AI/ML in business practice
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/dawid-krysa/">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
-  <a href="https://www.credly.com/users/dawid-krysa">
-    <img src="https://img.shields.io/badge/Credly-FF6C0C?style=flat&logo=credly&logoColor=white" alt="Credly"/>
-  </a>
-</p>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/dawid-krysa/) [![Credly](https://img.shields.io/badge/Credly-FF6C0C?style=flat&logo=credly&logoColor=white)](https://www.credly.com/users/dawid-krysa)
 
 ---
 
@@ -26,26 +19,18 @@ I combine engineering skills (Python, SQL, API) with running business workshops 
 
 ### Tech stack
 
-<p align="left">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white"/>
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=flat&logo=postgresql&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Flask-000000?style=flat&logo=flask&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat&logo=streamlit&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Jupyter-F37626?style=flat&logo=jupyter&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Red%20Hat%20OpenShift-EE0000?style=flat&logo=redhatopenshift&logoColor=white"/>
-  <img src="https://img.shields.io/badge/IBM%20Cloud-1261FE?style=flat&logo=ibm&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Figma-F24E1E?style=flat&logo=figma&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white"/>
-</p>
+[![](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white) [![](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=postgresql&logoColor=white)](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=postgresql&logoColor=white) [![](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white) [![](https://img.shields.io/badge/Flask-000000?style=flat&logo=flask&logoColor=white)](https://img.shields.io/badge/Flask-000000?style=flat&logo=flask&logoColor=white) [![](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white)](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white) [![](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white) [![](https://img.shields.io/badge/Redis-DC382D?style=flat&logo=redis&logoColor=white)](https://img.shields.io/badge/Redis-DC382D?style=flat&logo=redis&logoColor=white) [![](https://img.shields.io/badge/RabbitMQ-FF6600?style=flat&logo=rabbitmq&logoColor=white)](https://img.shields.io/badge/RabbitMQ-FF6600?style=flat&logo=rabbitmq&logoColor=white) [![](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat&logo=streamlit&logoColor=white)](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat&logo=streamlit&logoColor=white) [![](https://img.shields.io/badge/Flet-00B4D8?style=flat&logo=flutter&logoColor=white)](https://img.shields.io/badge/Flet-00B4D8?style=flat&logo=flutter&logoColor=white) [![](https://img.shields.io/badge/Jupyter-F37626?style=flat&logo=jupyter&logoColor=white)](https://img.shields.io/badge/Jupyter-F37626?style=flat&logo=jupyter&logoColor=white) [![](https://img.shields.io/badge/Red%20Hat%20OpenShift-EE0000?style=flat&logo=redhatopenshift&logoColor=white)](https://img.shields.io/badge/Red%20Hat%20OpenShift-EE0000?style=flat&logo=redhatopenshift&logoColor=white) [![](https://img.shields.io/badge/IBM%20Cloud-1261FE?style=flat&logo=ibm&logoColor=white)](https://img.shields.io/badge/IBM%20Cloud-1261FE?style=flat&logo=ibm&logoColor=white) [![](https://img.shields.io/badge/Figma-F24E1E?style=flat&logo=figma&logoColor=white)](https://img.shields.io/badge/Figma-F24E1E?style=flat&logo=figma&logoColor=white) [![](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
 
-**Architecture & analysis:** ESB, REST/SOAP API, BPMN 2.0, UML, HLD/LLD
+**Architecture & analysis:** ESB, REST/SOAP API, BPMN 2.0, UML, HLD/LLD, event-driven architecture (Redis Streams/RabbitMQ)
 **IBM platforms:** Cloud Pak for Business Automation (BPM, ECM), watsonx, Process Mining
 **Methodologies:** Scrum, Waterfall
 
 ---
 
 ### Selected projects
+
+**[Envelo](https://github.com/dawidkrysa/envelo)**
+Self-hosted budgeting app inspired by YNAB's envelope method, built as Python microservices (FastAPI) with event-driven communication over Redis/RabbitMQ. PostgreSQL for storage, fully Dockerized, with AI-powered transaction categorization and proactive overspending alerts. Frontend planned with Flet (web + mobile from one codebase).
 
 **[Micro-niche Radar — it-market-analysis](https://github.com/dawidkrysa/it-market-analysis)**
 A multi-page Streamlit app analyzing niches and trends in the Polish IT job market. Automated job scraping (JustJoinIT, No Fluff Jobs, TheProtocol.it), data stored in PostgreSQL, a regression module and ROI calculator, Plotly visualizations, all containerized with Docker.
@@ -65,9 +50,4 @@ A RAG application that analyzes project requirements against IBM Business Automa
 
 ### Contact
 
-Best reached via [LinkedIn](https://www.linkedin.com/in/dawid-krysa/) or email: dawidpkrysa@gmail.com
-
-<!--
-Optional: dynamic GitHub stats
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=dawidkrysa&show_icons=true&theme=dark)
--->
+Best reached via [LinkedIn](https://www.linkedin.com/in/dawid-krysa/) or email: <dawidpkrysa@gmail.com>
