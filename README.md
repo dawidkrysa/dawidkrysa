@@ -35,9 +35,6 @@ Self-hosted budgeting app inspired by YNAB's envelope method, built as Python mi
 **[Micro-niche Radar — it-market-analysis](https://github.com/dawidkrysa/it-market-analysis)**
 A multi-page Streamlit app analyzing niches and trends in the Polish IT job market. Automated job scraping (JustJoinIT, No Fluff Jobs, TheProtocol.it), data stored in PostgreSQL, a regression module and ROI calculator, Plotly visualizations, all containerized with Docker.
 
-**[IBM-Solution-Finder](https://github.com/dawidkrysa/IBM-Solution-Finder)**
-A RAG application that analyzes project requirements against IBM Business Automation Workflow (BAW) documentation to support solution feasibility assessment and classification.
-
 ---
 
 ### Certifications
